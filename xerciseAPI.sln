@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "XERCISE-Tests", "XERCISE-Tests\XERCISE-Tests.csproj", "{E802EFBB-CCAF-4254-905D-AE9C56789E7D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "xerciseAPI", "XERCISE-api\xerciseAPI.csproj", "{2A5978C9-7B87-45F8-A1DE-C6BCA1AF8B70}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E802EFBB-CCAF-4254-905D-AE9C56789E7D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E802EFBB-CCAF-4254-905D-AE9C56789E7D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E802EFBB-CCAF-4254-905D-AE9C56789E7D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E802EFBB-CCAF-4254-905D-AE9C56789E7D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2A5978C9-7B87-45F8-A1DE-C6BCA1AF8B70}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2A5978C9-7B87-45F8-A1DE-C6BCA1AF8B70}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2A5978C9-7B87-45F8-A1DE-C6BCA1AF8B70}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2A5978C9-7B87-45F8-A1DE-C6BCA1AF8B70}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {83755C9B-146E-4348-9311-21971EAE1BBE}
+	EndGlobalSection
+EndGlobal
